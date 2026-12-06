@@ -1,0 +1,36 @@
+#white{
+    color:white
+}
+html {
+    background-color: black;
+}
+body {
+    max-width: 70;
+    margin: 0 auto;
+}
+h1,h2 {
+  color: rgb(8, 156, 8);
+  text-align: center;
+}
+p {
+    color: white;
+    text-align: center;
+}
+a, a:visited {
+    color: lightgreen;
+}
+a:hover {
+    color:lightblue;
+}
+
+.btn {
+    background-color: blue;
+    color: white;
+    transition: background-color 0.3s;
+}
+.btn:hover {
+    background-color: green;
+}
+img {
+    max-width: 100%
+}
